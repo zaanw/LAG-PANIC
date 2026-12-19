@@ -1,4 +1,4 @@
-# Lag Panic ⚡
+# Lag Panic 
 
 Current development version: **0.3.0-beta.4**. This is not a tested stable release.
 
